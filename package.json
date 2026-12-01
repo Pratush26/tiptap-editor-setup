@@ -47,6 +47,7 @@
   ],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
+    "prepublishOnly": "npm run build && node -e \"require('./dist/index.cjs');require('./dist/preview.cjs')\"",
     "build": "tsup && sass src/styles/index.scss dist/styles.css --no-source-map && sass src/styles/preview.scss dist/preview.css --no-source-map"
   },
   "dependencies": {
