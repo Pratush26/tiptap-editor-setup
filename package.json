@@ -1,6 +1,6 @@
 {
   "name": "@pratush26/tiptap-rte",
-  "version": "1.0.5",
+  "version": "1.1.0",
   "description": "This is an rich text editor over tiptap editor templete",
   "keywords": [
     "tiptap",
@@ -31,7 +31,13 @@
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
     },
-    "./styles.css": "./dist/styles.css"
+    "./preview": {
+      "types": "./dist/preview.d.ts",
+      "import": "./dist/preview.js",
+      "require": "./dist/preview.cjs"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./preview.css": "./dist/preview.css"
   },
   "files": [
     "dist"
@@ -41,7 +47,7 @@
   ],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsup && sass src/styles/index.scss dist/styles.css --no-source-map"
+    "build": "tsup && sass src/styles/index.scss dist/styles.css --no-source-map && sass src/styles/preview.scss dist/preview.css --no-source-map"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",
